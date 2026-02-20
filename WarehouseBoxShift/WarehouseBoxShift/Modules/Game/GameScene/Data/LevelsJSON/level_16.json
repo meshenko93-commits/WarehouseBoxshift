@@ -1,0 +1,14 @@
+{
+    "id": 16,
+    "field": {
+        "size": 5,
+        "skin": 1
+    },
+    "grid": [
+        [null, "wall_1", "target", "wall_1", null],
+        [null, null, "hole", null, null],
+        [null, "wall_1", null, "wall_1", null],
+        [null, "block_2", null, "block_2", null],
+        [null, null, "hero", null, null]
+    ]
+}
